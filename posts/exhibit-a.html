@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How a PhD photograph explains probabilistic knowledge representation">
+  <title>Exhibit A – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/exhibit-a.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Exhibit A – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/exhibit-a.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Exhibit A – True but Irrelevant">
+  <meta property="og:description" content="How a PhD photograph explains probabilistic knowledge representation">
+  <meta name="twitter:description" content="How a PhD photograph explains probabilistic knowledge representation">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="knowledge-graphs">
+  <meta property="article:tag" content="data-modelling">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Exhibit A",
+    "description": "How a PhD photograph explains probabilistic knowledge representation",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/exhibit-a.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/exhibit-a.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "knowledge-graphs, data-modelling",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Exhibit A",
+        "item": "https://mrrob.mijnweb.site/posts/exhibit-a.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">Exhibit A</h1>
+    <p class="post-subtitle">How a PhD photograph explains probabilistic knowledge representation</p>
+    <div class="post-meta"><a class="tag" href="../tags/knowledge-graphs.html">knowledge-graphs</a><a class="tag" href="../tags/data-modelling.html">data-modelling</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written February 2021 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <p>Suppose I had to prove that I truly received a PhD. The photo below can be used as part of the evidence. People familiar with the Dutch academic ceremony would recognise that this is a picture taken after a PhD ceremony, presumably with the candidate's parents and PhD supervisor. There are people who believe the Apollo landings were filmed on Earth, so there is always a likelihood that such a photo could have been staged. And obviously there are much stronger forms of evidence, such as a copy of the diploma – although even that could be forged unless it is certified.</p>
+<p><img alt="Photo showing PhD advisor, Rob, Rob's parents." src="../img/phd.jpg" loading="lazy" decoding="async" /> <em>Photo taken after I received my PhD, with my thesis advisor and my parents, 11 February 1991.</em></p>
+<p>Now suppose we want to build a "PhD resolver": a system that uses artificial intelligence – which is after all a surrogate for "sources familiar with the domain" – and subject-matter experts to find out whether someone really did receive a PhD. The first thing we have is the photo, which is a piece of evidence. We call it an <em>exhibit</em>. We would use face-recognition software to detect four people, four <em>occurrences</em> of the person entity, on the photo. The face-recognition algorithm could get it wrong: it could detect only three people because one is facing the wrong way, or mistake a face in a framed painting as an additional face. After this step we would match the faces with our reservoir of known people entities. The matching software would make a confident match of the face on the right with the entity that represents the candidate. </p>
+<p>All in all, we collected the following relevant assertions:</p>
+<ol>
+<li>Exhibit of type "photo" acquired by harvester at time T0</li>
+<li>Occurrence of a person with face F4 detected on photo by face-recognition software with confidence X at time T1</li>
+<li>Occurrence matched with the candidate by person-matcher with confidence Y at time T2</li>
+<li>Occurrence of a person with face F4 meets criteria for PhD candidate, as concluded by PhD-resolver AI with confidence Z at time T3</li>
+</ol>
+<p>Pity that the person-matcher confused the candidate with his father 😃. </p>
+<p>The principles outlined above are exactly the ones that form the foundations of a modern research data platform. Harvesters acquire data that is used as evidence that an entity exists. The type and provenance of the data matters a great deal in determining the credibility of the evidence. That evidence is an <em>exhibit</em>.</p>
+<p>An exhibit for a Works entity – a published article, a conference paper, a book chapter – can be a file downloaded from a publisher (high credibility), a mention in a news article (low credibility), a record received from a bibliographic aggregator, or even a bibliographic reference in another work. An exhibit for a Funding entity can be an acknowledgement of funding in an article, or the text of a grant award notice. A core problem in older data models is the lack of separation between the exhibits and the entities: the material harvested from a funding agency is treated as the award itself, when in fact it is only a <em>notice</em> of an award – an exhibit that must be linked to the funding entity. The more exhibits the better., or in other words: "duplicates are good".</p>
+<p>The next step is to identify <em>occurrences</em> of entities on the exhibit. A harvested piece of evidence can double as exhibit for many entities: an article exhibit contains author names, affiliations, references, and therefore also serves as exhibit for those occurrences. Recognising occurrences on an exhibit is also referred to as "tagging" or "structuring". This is the second place where a degree of confidence enters, because these tools are good but not perfect.</p>
+<p>The subsequent step is to match the occurrences of entities on the exhibits with the known reservoir of entities in our graph and, if we believe there is no match, to create a new entity. These are the entity-resolver components. Again this matching takes place with a degree of confidence.</p>
+<p>Forming the entities is not just triggered by the arrival of new exhibits: we stir the pot continually, detecting new or breaking old connections. This is why it is dangerous to fall into the trap of starting from the inflow. Those close to the inflow know how dangerous it is out there on the waves. Those who are looking at the ocean – the entire corpus as seen through the knowledge layer – perceive the waves as a mere ripple. In a data platform, we have to embrace both.</p>
+<p>Lastly, since our entities are emergent out of a huge pool of exhibits, it is our job to form a <em>context view</em> that all products can rely on. We can be flexible: consumers can have looser ideas about confidence levels, but there is only one way in which this looseness creates meaningful results.</p>
+<p>We now know:</p>
+<ol>
+<li>Exhibit X harvested by harvester … at time …</li>
+<li>Occurrence O found on X by entity-recognition module … at time … with confidence …</li>
+<li>O matched with known entity E by entity-resolver module … at time … with confidence …</li>
+<li>X is an exhibit for E</li>
+</ol>
+<p>Each of these statements can be overruled or negated by a data operator – a human in the loop. And each statement is made available through a knowledge-discovery layer, allowing data products to be built on top of it.</p>
+<p>In the world of journal and book publishing, everything is a little more "real" than in the world of research intelligence, which hangs together from probabilities. In publishing we cannot produce an article with a degree of confidence. The people involved – authors, editors, reviewers – are real customers with an ongoing live interaction. This more real-world area deals with <em>manifestations</em> of the work entity, and comes with versions, workflow, and customer-interaction aspects. Manifestations can act as exhibits, but not the other way around.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/data-cleansing-vs-laundering.html">A fine line between data cleansing and data laundering</a></span> <span class="blog-list-subtitle">The principle of faithful exhibit capture – and why correcting the input is the wrong answer</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/profile-ready-entities.html">Profile-ready entities</a></span> <span class="blog-list-subtitle">Why technical entity definitions and user-facing profile pages don&#x27;t always map one-to-one</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/data-products-and-quality.html">How data products lead the way for quality</a></span> <span class="blog-list-subtitle">Measuring capability quality instead of data product quality is how we fool ourselves</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="minigraphs.html" rel="next">Next: Minigraphs →</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

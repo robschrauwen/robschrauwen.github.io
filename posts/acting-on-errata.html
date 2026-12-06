@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A broadcast correction from the paper era – and why databases should actually apply it">
+  <title>Acting on errata – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/acting-on-errata.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Acting on errata – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/acting-on-errata.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Acting on errata – True but Irrelevant">
+  <meta property="og:description" content="A broadcast correction from the paper era – and why databases should actually apply it">
+  <meta name="twitter:description" content="A broadcast correction from the paper era – and why databases should actually apply it">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="publishing-history">
+  <meta property="article:tag" content="data-modelling">
+  <meta property="article:tag" content="content-standards">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Acting on errata",
+    "description": "A broadcast correction from the paper era – and why databases should actually apply it",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/acting-on-errata.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/acting-on-errata.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "publishing-history, data-modelling, content-standards",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Acting on errata",
+        "item": "https://mrrob.mijnweb.site/posts/acting-on-errata.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">Acting on errata</h1>
+    <p class="post-subtitle">A broadcast correction from the paper era – and why databases should actually apply it</p>
+    <div class="post-meta"><a class="tag" href="../tags/publishing-history.html">publishing-history</a><a class="tag" href="../tags/data-modelling.html">data-modelling</a><a class="tag" href="../tags/content-standards.html">content-standards</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written March 2023 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <h2>A ChatGPT author</h2>
+<p>Publishers follow different methods to deal with errors in the authorship of an article. One is to create a new version of the article with the correct list of authors. Another is to leave the article intact and publish an erratum in a later issue. Yet another is to do both.</p>
+<p>Creating a new version of a published article is not a generally accepted practice, because it is seen as interfering with the history of science. With full transparency about older versions, clear change logs, and the CrossMark standard for marking versions, this should in principle be acceptable. But many publishers and databases resist it.</p>
+<p>The erratum – or corrigendum – is a method dating back to the paper era. At the time, the only way to deal with an error was to broadcast a message in a subsequent issue. In the electronic age we started linking the erratum to the article, so that a reader could be notified. On a full-text publishing platform this is an acceptable method. But what about a secondary database?</p>
+<p>Consider this case: an article was published with an AI tool listed as an author – a practice that several journals have since explicitly prohibited. The article's publisher subsequently issued a corrigendum stating that the AI tool is not an author of this article. On a full-text platform, linking the corrigendum to the original article is sensible: the reader can see both.</p>
+<p>On a secondary database, the conventional rule is to follow what the publisher stated in the original article. The result: the AI tool <em>remains listed as an author</em>, and continues to appear in its author profile. The corrigendum achieved the opposite of what was intended.</p>
+<h2>What an erratum is for</h2>
+<p>I have always believed this is the wrong approach. Our mission is to build a representation of the world of research. A broadcast message has been sent stating someone is not an author. Our job is to <em>act on what the erratum instructs us to do</em>. That is what the erratum is for.</p>
+<p>The fundamental problem is our mental model of the "record page" as something that represents the article as it arrived. In the evidence-based model, all the input – the original article, the corrigendum, any further updates – is treated as <em>evidence</em> from which the representation of the world of research is <em>constructed</em>. There is no single record that arrived and must be displayed as-is. There is a profile page that must represent our current best understanding of what happened.</p>
+<h2>The article profile page</h2>
+<p>A more useful way to think of what we need is an article's <em>profile page</em>: a page aimed at showcasing the article and all its details to the world. The profile page should present the article and the erratum together – it is a mistake to give errata their own separate pages, and errata's citation counts should not play a role in bibliometrics at all. The same principle applies to translations of articles: we should not spread the citations of one piece of research across two versions, diluting its true impact.</p>
+<p>Such a profile page would contain:</p>
+<ul>
+<li>The details of all the publications that belong together, with explanations of the different exhibits and their provenance</li>
+<li>Related works: errata, translations, corrections, retractions</li>
+<li>Citation counts applied to the <em>profile</em>, not to individual versions</li>
+</ul>
+<p>Searches for any of the related works would lead the user to the same profile. This also works for patent families, conference paper versions, and similar cases.</p>
+<p>The profile page concept is a consequence of taking the evidence model seriously. It solves a cluster of related problems – errata, translations, versions, corrections – with one coherent approach.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/content-modernization.html">Content modernization starts with content, not systems</a></span> <span class="blog-list-subtitle">The general mindset is towards systems modernization – but users are waiting for modernized content</span></li>
+<li class="blog-list-item"><span class="blog-list-date">7 October 2026</span><span class="blog-list-title"><a href="../posts/bloodlines-and-given-names.html">Bloodlines</a></span> <span class="blog-list-subtitle">What tagging given names tells us about company history (and about data modeling)</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/books-in-a-journals-database.html">Are we helping book authors and editors?</a></span> <span class="blog-list-subtitle">Filling coverage gaps doesn&#x27;t make a good data product if the underlying model is built for journals</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="cpld-and-history.html" rel="next">Next: CP/LD, and a bit of history →</a> <a href="keep-an-eye-on-the-prize.html" rel="prev">← Previous: Keep an eye on the prize</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

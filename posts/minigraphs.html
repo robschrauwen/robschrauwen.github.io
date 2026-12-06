@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A canvas plus annotations – a better way to structure scholarly content">
+  <title>Minigraphs – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/minigraphs.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Minigraphs – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/minigraphs.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Minigraphs – True but Irrelevant">
+  <meta property="og:description" content="A canvas plus annotations – a better way to structure scholarly content">
+  <meta name="twitter:description" content="A canvas plus annotations – a better way to structure scholarly content">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="content-modelling">
+  <meta property="article:tag" content="linked-data">
+  <meta property="article:tag" content="xml">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Minigraphs",
+    "description": "A canvas plus annotations – a better way to structure scholarly content",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/minigraphs.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/minigraphs.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "content-modelling, linked-data, xml",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Minigraphs",
+        "item": "https://mrrob.mijnweb.site/posts/minigraphs.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">Minigraphs</h1>
+    <p class="post-subtitle">A canvas plus annotations – a better way to structure scholarly content</p>
+    <div class="post-meta"><a class="tag" href="../tags/content-modelling.html">content-modelling</a><a class="tag" href="../tags/linked-data.html">linked-data</a><a class="tag" href="../tags/xml.html">xml</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written August 2021 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <p>The content model I have long advocated organises scholarly content around two distinct layers: the <em>canvas</em> and the <em>minigraphs</em>.</p>
+<h2>The canvas</h2>
+<p>The canvas is an expression of the digital document, with as little interpretation as possible. This is a huge conceptual difference compared with traditional journal-article XML, in which we ignore the provenance of assertions and don't allow for multiple interpretations. The canvas contains markup and its suggested format is HTML5 – or more precisely, HTML5 plus embedded illustrations and media in a ZIP package.</p>
+<p>Today, many secondary databases store records that have neither markup nor illustrations. That is wrong. Products not interested in markup can strip it out, or request it to be stripped out. But the content platform should not make that decision on behalf of all possible consumers.</p>
+<h2>The minigraphs</h2>
+<p>The minigraphs are annotations layered on top of the canvas. With "annotations" we mean any assertion we want to make about the canvas, or portions of the canvas. The word "graph" indicates a collective of such assertions expressed in RDF – for instance <a href="https://json-ld.org/">JSON-LD</a>. The prefix "mini" emphasises that the annotations are as single-minded as possible: they record the outcome of one process at a time and therefore have a unique provenance. There can be minigraphs about the same assertion but from different origins, and the minigraphs can contradict each other. Through the knowledge layer, the standard view on each entity is then assembled from all available minigraphs.</p>
+<p>With "as little interpretation as possible" we mean that the canvas must remain neutral. It detects person names but refrains from calling these "authors". The fact that the names represent a contributor occurrence, and more precisely an <em>author</em> occurrence, is the result of a distinct interpretation step recorded as a separate minigraph.</p>
+<p>One way to visualise the canvas with minigraphs is as a Word file with hand-drawn annotations stuck on top – the way a copy editor would add them on paper in the old days. But the annotations are not added directly on the page; they exist in their own layers, like layers in Photoshop, and we can pick and choose the layers that are relevant. This also means we can have multiple, independent annotators working on the same canvas at the same time, each contributing their own minigraph.</p>
+<p>The annotations are more truly "tags" than the XML tags of old: they are stuck onto a feature and say something about it in an appropriate vocabulary. Depending on the target audience the vocabulary is more or less detailed. If one wants to tell the outside world about it – where "outside world" means machines interpreting the data in the spirit of the Semantic Web – one might choose a widely understood external vocabulary. Deeper annotation, needed inside a data platform, can use a domain's own vocabulary. We do not need to burden the outside world with fine-grained internal detail unless it is really needed.</p>
+<p>The annotations also allow us to support other algorithms or subject-matter experts making assertions that live side by side. We can pick and choose what is best in the consumption layer, taking note of entitlements.</p>
+<p>This is a huge difference compared with the old approach of trying to capture everything in one XML file. We must avoid the old-style desire to capture each detail in one big file – it doesn't matter whether that file is XML or JSON – and instead think carefully about who we tell what, and why, and separate interpretations accordingly.</p>
+<h2>Three ground rules for the data</h2>
+<p>In the annotations, we want to adhere to three principles:</p>
+<ol>
+<li><strong>Record provenance.</strong> Always make it clear who did what and why.</li>
+<li><strong>Ground data in time.</strong> Many properties are grounded in time – countries cease to exist, organisations evolve, people change names – but this is seldom modelled properly.</li>
+<li><strong>Respect zero.</strong> There is a meaningful difference between not recording anything and recording that something isn't there.</li>
+</ol>
+<p>These three rules sound simple. Violating them – and legacy data systems violate them constantly – creates compounding problems that are surprisingly expensive to fix.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/content-modelling.html">Content modelling = modelling the content</a></span> <span class="blog-list-subtitle">The central lesson from thirty years of practice – model what the content says, not what the world should look like</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/beauty-of-minigraphs.html">The beauty of minigraphs</a></span> <span class="blog-list-subtitle">A worked example showing what goes wrong with a single XML file – and how minigraphs fix it</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/cpld-and-history.html">CP/LD, and a bit of history</a></span> <span class="blog-list-subtitle">A new NISO standard prompts a look at thirty years of content standards – and what comes next</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="two-dimensions-of-content.html" rel="next">Next: The two dimensions of content →</a> <a href="exhibit-a.html" rel="prev">← Previous: Exhibit A</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

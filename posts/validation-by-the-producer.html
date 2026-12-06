@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A principle learned the hard way in the 1990s – and still worth repeating">
+  <title>Validation by the producer, verification by the… – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/validation-by-the-producer.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Validation by the producer, verification by the consumer – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/validation-by-the-producer.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Validation by the producer, verification by the consumer – True but Irrelevant">
+  <meta property="og:description" content="A principle learned the hard way in the 1990s – and still worth repeating">
+  <meta name="twitter:description" content="A principle learned the hard way in the 1990s – and still worth repeating">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="data-quality">
+  <meta property="article:tag" content="publishing-history">
+  <meta property="article:tag" content="standards">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Validation by the producer, verification by the consumer",
+    "description": "A principle learned the hard way in the 1990s – and still worth repeating",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/validation-by-the-producer.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/validation-by-the-producer.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "data-quality, publishing-history, standards",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Validation by the producer, verification by the consumer",
+        "item": "https://mrrob.mijnweb.site/posts/validation-by-the-producer.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">Validation by the producer, verification by the consumer</h1>
+    <p class="post-subtitle">A principle learned the hard way in the 1990s – and still worth repeating</p>
+    <div class="post-meta"><a class="tag" href="../tags/data-quality.html">data-quality</a><a class="tag" href="../tags/publishing-history.html">publishing-history</a><a class="tag" href="../tags/standards.html">standards</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written February 2024 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <p>While waiting for a takeaway Chinese order, I watched a few large orders being prepared for other customers. All the boxes were inspected – some quickly, some more thoroughly – and then packaged up. A basic principle at work: <em>validation must be done by the producer</em>. The consumer only needs to verify that validation has been done. Only the things absolutely vital to the consumer have to be re-validated.</p>
+<p>This applies to data deliveries too.</p>
+<h2>A twenty-year-old lesson</h2>
+<p>It will be twenty years ago that the Electronic Warehouse II went live – Elsevier's system that has underpinned the delivery of scientific publishing content to downstream products ever since. Based on some years of earlier experience with a QC tool, ideas around <em>validation at the source, verification at the target</em> were formalised in what became known as Vtool (validation tool) and built into the warehouse.</p>
+<p>Checking against a DTD or schema alone had long been seen as inadequate. A document can be schema-valid and still be substantively wrong. The validation tool added many additional checks, going well beyond structural correctness to things like semantic consistency, completeness of required fields, and adherence to agreed conventions.</p>
+<p>The rule was: the sender validates the dataset with the tool before dispatch, and passes the results alongside the dataset to the warehouse in the form of a "fingerprint" – a digest that today we might call a checksum or a manifest. The warehouse can verify that it was indeed <em>this</em> dataset that was validated, and import the package. Crucially, the validation tool was provided by the platform, developed by a different team than the main recipients, so as to avoid baking in data-interpretation mistakes.</p>
+<p>On output we introduced an equivalent "output validation tool", because the same principles we impose on suppliers must be imposed on ourselves when we deliver data. This was harder, because the whole corpus has a mixture of qualities owing to content created very early on when things weren't as rigid.</p>
+<h2>What validation describes</h2>
+<p>Vtool describes what is <em>wrong</em>, not what is <em>right</em>. When a dataset passes it, it is no guarantee that the dataset is correct; but if it does not pass, it is certain that something is wrong. The tool does not take away the supplier's own responsibility to deliver correct data.</p>
+<p>This is an important distinction. It is not fair if someone inside the platform organisation can point to anything they see in the data and declare it wrong – how could anyone have known? At the same time, we don't want to prescribe every move a supplier must make, because there will always be a case not yet described.</p>
+<p>The answer is <em>education</em>. The effort we put into thorough documentation – the <em>Tag by Tag</em>, careful guides for complex cases, worked examples of potential pitfalls – was deliberately different from giving suppliers a rules-and-mapping-tables approach. The latter reduces the supplier to someone who carries out rules mechanically. The former has the intention to educate people to understand the <em>why</em>, so they can handle novel cases correctly.</p>
+<h2>Mechanisms for managing change</h2>
+<p>Implementing a validation tool at both ends of a data delivery is only possible if there is a mechanism for managing change without bringing everything to a halt. We implemented a rule accepting two versions of the tool simultaneously, with the older version being retired after a period to allow suppliers time to switch over, and with the ability to quickly roll back if a problem emerged.</p>
+<p>For data or workflows that didn't yet meet all the checks – older content, recently acquired material, content from special projects – a "skip checks" mechanism allowed specific checks to be waived. Waiving is a deliberate decision that does not remove responsibility. The act of waiving is itself recorded.</p>
+<p>The most important cultural point: when something new came up, the starting point was that <em>data design would precede anything else</em>. Everyone knew about the checks on the data and could run them themselves. This meant that validation was always in the forefront of everyone's mind very early in every project – not an afterthought applied at the end.</p>
+<p>That is still the right approach. When the principle is violated – when validation becomes someone else's problem, applied late, or negotiated away – the consequences accumulate in ways that are expensive to fix.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">7 October 2026</span><span class="blog-list-title"><a href="../posts/bloodlines-and-given-names.html">Bloodlines</a></span> <span class="blog-list-subtitle">What tagging given names tells us about company history (and about data modeling)</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/books-in-a-journals-database.html">Are we helping book authors and editors?</a></span> <span class="blog-list-subtitle">Filling coverage gaps doesn&#x27;t make a good data product if the underlying model is built for journals</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/is-an-editorial-an-editorial.html">Is an editorial an editorial?</a></span> <span class="blog-list-subtitle">Model the content, not the words – the central lesson of content modelling, applied to document types</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="abstracts-en-vogue.html" rel="next">Next: Abstracts are en vogue again →</a> <a href="cpld-and-history.html" rel="prev">← Previous: CP/LD, and a bit of history</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

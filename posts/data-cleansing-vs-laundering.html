@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The principle of faithful exhibit capture – and why correcting the input is the wrong answer">
+  <title>A fine line between data cleansing and data… – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="A fine line between data cleansing and data laundering – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="A fine line between data cleansing and data laundering – True but Irrelevant">
+  <meta property="og:description" content="The principle of faithful exhibit capture – and why correcting the input is the wrong answer">
+  <meta name="twitter:description" content="The principle of faithful exhibit capture – and why correcting the input is the wrong answer">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="data-modelling">
+  <meta property="article:tag" content="data-quality">
+  <meta property="article:tag" content="knowledge-graphs">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "A fine line between data cleansing and data laundering",
+    "description": "The principle of faithful exhibit capture – and why correcting the input is the wrong answer",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "data-modelling, data-quality, knowledge-graphs",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "A fine line between data cleansing and data laundering",
+        "item": "https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">A fine line between data cleansing and data laundering</h1>
+    <p class="post-subtitle">The principle of faithful exhibit capture – and why correcting the input is the wrong answer</p>
+    <div class="post-meta"><a class="tag" href="../tags/data-modelling.html">data-modelling</a><a class="tag" href="../tags/data-quality.html">data-quality</a><a class="tag" href="../tags/knowledge-graphs.html">knowledge-graphs</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written November 2024 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <p>The PhD photograph used in a <a href="/posts/exhibit-a.html">previous post</a> to explain the concepts of exhibit, occurrence, and entity illustrates another principle equally well.</p>
+<p>The photo contains a painting on the wall in the background. Its subject's face might be incorrectly recognised as a fifth person by face-recognition software. Would the job of the domain responsible for matching and clustering faces get easier if we erased the painting from the photo before handing it to them?</p>
+<p>The answer is yes – but it is the wrong question to ask. It is <em>forbidden</em> to tamper with the evidence. Exhibits that have been tampered with are no longer admissible.</p>
+<h2>Data cleansing vs. data laundering</h2>
+<p>Many misspellings of place names appear in the affiliations submitted with scientific articles. New technology makes correcting them easier than ever. It is tempting to normalise "Massachsetts" to "Massachusetts" in the incoming record. But our job is to record it with the precise spelling error – and then match and cluster correctly regardless. Correcting the input data changes data <em>cleansing</em> into data <em>laundering</em>.</p>
+<p>Similarly: Burma was renamed Myanmar in 1989. It is tempting to update the name in every old article. But an article written when it was still called Burma will always be written in Burma. Our job is to record it faithfully and map it to Myanmar correctly – but not by changing the input.</p>
+<h2>Where to fix things</h2>
+<p>Creating a clear wall between what happens on input (the exhibit store) and on output (the context views) is one of the pillars of the data strategy.</p>
+<p>Consider the "Massachusetts" example. Is it a better customer experience to see the name spelled correctly on an article page? No, actually, it is not. Customers trust the data because we make it clear what came from the original publisher. Any time we interfere with the data in an opaque way we create room for mistrust, because the user does not know where else we might be interfering.</p>
+<p>What <em>is</em> good is to link the affiliation to the correct target regardless – and even to make it visually clear that according to us the situation is different from what the publisher stated. We provide provenance clues: we state that the painting is being ignored, rather than simply removing it from the photograph.</p>
+<p>In the same way, Myanmar should get all the attribution it deserves – including all articles written in Burma. But that attribution must be applied in the <em>output</em> data product, not by altering the input. The person responsible for the Country/Region entity must ensure that articles attributed to Burma map correctly to Myanmar today.</p>
+<h2>Why this principle is hard to maintain</h2>
+<p>The problem is that data laundering <em>ostensibly</em> eliminates the problem: the data now appears correct. This means there is no burning platform for the downstream people to act correctly. It also means that input data product owners are put in a difficult position: they do not want to be seen as going against the customer.</p>
+<p>On top of this, even if downstream teams would want to act correctly, prioritisation processes may not guarantee that the right fix makes the cut.</p>
+<p>The "don't remove the painting" strategy is not something for the distant future. It is the data strategy valid today. Only by holding on to it, and by fixing things at the right place, can a data platform remain trustworthy over the long term.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/data-products-and-quality.html">How data products lead the way for quality</a></span> <span class="blog-list-subtitle">Measuring capability quality instead of data product quality is how we fool ourselves</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/two-dimensions-of-content.html">The two dimensions of content</a></span> <span class="blog-list-subtitle">Analytics and presentation impose completely different requirements on the same data</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/profile-ready-entities.html">Profile-ready entities</a></span> <span class="blog-list-subtitle">Why technical entity definitions and user-facing profile pages don&#x27;t always map one-to-one</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="twenty-years-tag-by-tag.html" rel="next">Next: Twenty years of Tag by Tag →</a> <a href="content-modelling.html" rel="prev">← Previous: Content modelling = modelling the content</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

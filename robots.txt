@@ -1,0 +1,7 @@
+# robots.txt for mrrob.mijnweb.site
+
+User-agent: *
+Disallow: /webstats.html
+Sitemap: https://mrrob.mijnweb.site
+
+Sitemap: https://mrrob.mijnweb.site/sitemap.xml

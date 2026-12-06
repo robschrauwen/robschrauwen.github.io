@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Some short rules that have guided content and data work for decades – and why ISO standards often violate them">
+  <title>Data mottos worth repeating – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/data-mottos.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Data mottos worth repeating – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/data-mottos.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Data mottos worth repeating – True but Irrelevant">
+  <meta property="og:description" content="Some short rules that have guided content and data work for decades – and why ISO standards often violate them">
+  <meta name="twitter:description" content="Some short rules that have guided content and data work for decades – and why ISO standards often violate them">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="data-modelling">
+  <meta property="article:tag" content="standards">
+  <meta property="article:tag" content="xml">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Data mottos worth repeating",
+    "description": "Some short rules that have guided content and data work for decades – and why ISO standards often violate them",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/data-mottos.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/data-mottos.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "data-modelling, standards, xml",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Data mottos worth repeating",
+        "item": "https://mrrob.mijnweb.site/posts/data-mottos.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">Data mottos worth repeating</h1>
+    <p class="post-subtitle">Some short rules that have guided content and data work for decades – and why ISO standards often violate them</p>
+    <div class="post-meta"><a class="tag" href="../tags/data-modelling.html">data-modelling</a><a class="tag" href="../tags/standards.html">standards</a><a class="tag" href="../tags/xml.html">xml</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written May 2022 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <p>Mottos are a powerful thing, provided they are repeated often. In my department we always had a set of short working principles – mottos – that people cited frequently. Over time I developed a specific set for data and content modelling. They are short enough to put on a Post-it, and when followed, they prevent an astonishing number of expensive mistakes.</p>
+<h2>The data mottos</h2>
+<ul>
+<li><strong>Always state provenance.</strong> Every assertion must say who made it and when.</li>
+<li><strong>Respect zero.</strong> There is a difference between not recording anything and recording that something is not present. These are very different states, and conflating them causes persistent, hard-to-debug errors downstream.</li>
+<li><strong>What is grounded in time should be grounded in time.</strong> Many properties change over time – countries cease to exist, organisations merge, people change names. If a datum was true at a specific moment, that moment must be part of the datum.</li>
+<li><strong>Content is inherently error-prone.</strong> Not because of incompetence, but because the world is complex and authors write under time pressure. The system must be built to accommodate this, not to pretend it away.</li>
+</ul>
+<h2>Why ISO standards often violate these rules</h2>
+<p>One common best practice in data work is to adhere to international standards – ISO standards in particular. I do not think that is a best practice at all, because many such standards violate the data mottos.</p>
+<p>Take ISO country codes. These aim to describe countries <em>now</em>, whereas a content database needs to record the country <em>at the time of publication</em>. An article written in the Soviet Union remains forever an article from the Soviet Union. The two-letter codes are notoriously unsuited: <code>CS</code> was used for Czechoslovakia and later for Serbia and Montenegro. Country code plus version number might be an option.</p>
+<p>Date and time standards are also not fit for purpose. Publication dates can be expressed as a whole year, as a season (<em>Spring 2022</em>), as a period (<em>July–August 2022</em>), as a partial date. Whatever ISO standard is available, it doesn't cover all these needs. Two better options:</p>
+<ul>
+<li><strong>Use the Library of Congress Extended Date/Time Format (<a href="http://www.loc.gov/standards/datetime/">EDTF</a>).</strong> Dates can be stored in an intuitive way, though there is limited support in standard software libraries.</li>
+<li><strong>Use time ranges consistently.</strong> Even a regular date would be stored as a time range from 00:00 to 23:59. This makes sorting and comparison natural and handles all edge cases gracefully.</li>
+</ul>
+<h2>Corrections as a special case</h2>
+<p>One further modelling point: how to deal with corrections and feedback. The question is whether a correction is a special kind of exhibit.</p>
+<p>The answer is no. Corrections record different information than exhibits. An unusual but defensible approach is not to relate them to exhibits at all, but to the <em>algorithm</em> that produced the original assertion. Human input is human intelligence (<em>HI</em>) sitting alongside the artificial intelligence of our processing modules. What we need is to store the HI suggestions and then weigh them as we would for a committee of services.</p>
+<p>This keeps the exhibit store clean – evidence is evidence, and a correction is not evidence – and allows the knowledge layer to hold both the original assertion and its challenge simultaneously, with full provenance.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/twenty-years-tag-by-tag.html">Twenty years of Tag by Tag</a></span> <span class="blog-list-subtitle">The printed XML documentation that standardised scientific publishing – and what comes after it</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/cpld-and-history.html">CP/LD, and a bit of history</a></span> <span class="blog-list-subtitle">A new NISO standard prompts a look at thirty years of content standards – and what comes next</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/keep-an-eye-on-the-prize.html">Keep an eye on the prize</a></span> <span class="blog-list-subtitle">The arguments used to justify each technology transition are usually things we could already do – the real reasons lie elsewhere</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="beauty-of-minigraphs.html" rel="next">Next: The beauty of minigraphs →</a> <a href="content-modernization.html" rel="prev">← Previous: Content modernization starts with content, not systems</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

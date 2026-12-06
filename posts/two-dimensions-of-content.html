@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Analytics and presentation impose completely different requirements on the same data">
+  <title>The two dimensions of content – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="The two dimensions of content – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="The two dimensions of content – True but Irrelevant">
+  <meta property="og:description" content="Analytics and presentation impose completely different requirements on the same data">
+  <meta name="twitter:description" content="Analytics and presentation impose completely different requirements on the same data">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="data-modelling">
+  <meta property="article:tag" content="data-quality">
+  <meta property="article:tag" content="knowledge-graphs">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "The two dimensions of content",
+    "description": "Analytics and presentation impose completely different requirements on the same data",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "data-modelling, data-quality, knowledge-graphs",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "The two dimensions of content",
+        "item": "https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">The two dimensions of content</h1>
+    <p class="post-subtitle">Analytics and presentation impose completely different requirements on the same data</p>
+    <div class="post-meta"><a class="tag" href="../tags/data-modelling.html">data-modelling</a><a class="tag" href="../tags/data-quality.html">data-quality</a><a class="tag" href="../tags/knowledge-graphs.html">knowledge-graphs</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written October 2021 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <h2>A fitness ring takes a nap</h2>
+<p>A few years ago I bought a wearable fitness ring. It measures movement, heart rate, temperature gradient, and various other things. When I looked at the app one day, it informed me I had taken a nap at 2pm. A nap?</p>
+<p>It took me a while to realise I had been to the dentist, and had spent eighteen minutes lying in the dentist's chair, which the ring had mistaken for a nap.</p>
+<p>Welcome to the world of precision and recall. An impressive deduction by the hard- and software – but not the right one. And one I would not want feeding directly into a system that lets my employer check on what I am up to. For that use case, no degree of accuracy under 100% is enough.</p>
+<h2>The two dimensions</h2>
+<p>This illustrates what I call the <em>two dimensions of the content</em>.</p>
+<p>The <strong>data dimension</strong> applies when we extract entities and use them for analytics use cases. These include completeness checks, pre-population of fields, recommendations, and topic classification. If we inadvertently misinterpret an author's input, there is still a good chance that we assign the correct topic classification; and if we don't, it factors into the classifier's own precision and recall. All these use cases are in a way "backstage".</p>
+<p>We enter a completely different world the moment we go on stage and present the article as a faithful representation of what the authors wrote – this is the <strong>presentation dimension</strong>. Then we need to get it absolutely right. It is the same as the difference between smiling at a ring detecting a nap (wow, that it can detect this!) and being furious that the world has been told a lie.</p>
+<p>The variability of journal article submissions is so enormous that automatically converting an article to a more structured form is very complex. It is hard but doable for analytics use cases. So let's start there.</p>
+<h2>Ingredients of trust</h2>
+<p>This leads to a further observation. A knowledge platform creates a representation of the world of research – that is its objective. It does this by constructing entities based on accumulated evidence. That world is an imaginary, probabilistic construct. Everyone knows that a model of the world is necessarily a simplification of reality. But let's look more closely.</p>
+<p>The representation is for the most part based on what we find in the scientific literature, because that is the richest corpus we have. But the scientific literature itself is a massive distortion of what really happens in the world of research. It completely escapes us that a researcher was awarded an important prize, chaired an influential committee, or was unmasked as a fraud. And even then, we don't capture the scientific literature very well: we have no record of editorial board memberships of all journals at any one time, so we cannot detect whether editors are helping their friends.</p>
+<p>This is <em>dimensionality reduction</em>: a multi-dimensional reality is written up in a one-dimensional way, and that single dimension is then used to reconstruct reality.</p>
+<p>Zoom into the corpus. Not all content is equal. Articles that appeared in journals selected by an independent board of scientists and researchers form the most valuable subset – the highest-standards content on which users can base important decisions with confidence. A preprint server contains many poor-quality papers; that collection exists for discovery use cases, not for high-end evaluation. The distinction must be crystal clear to every user.</p>
+<p>When we want to improve the completeness of older records with bibliographic references, we must be careful. Adding references for one publisher's journals alone would introduce a bias, because citation counts would go up more for authors who happened to publish in that publisher's journals. The content should be as rich as possible; however, older content should deliberately be excluded from metric computation if there are such problems with comprehensiveness, and this exclusion should be announced as a clear policy.</p>
+<p>Making principled decisions like this – and demonstrably adhering to them – is a key factor in building trust with the research community.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/data-cleansing-vs-laundering.html">A fine line between data cleansing and data laundering</a></span> <span class="blog-list-subtitle">The principle of faithful exhibit capture – and why correcting the input is the wrong answer</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/data-products-and-quality.html">How data products lead the way for quality</a></span> <span class="blog-list-subtitle">Measuring capability quality instead of data product quality is how we fool ourselves</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/profile-ready-entities.html">Profile-ready entities</a></span> <span class="blog-list-subtitle">Why technical entity definitions and user-facing profile pages don&#x27;t always map one-to-one</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="content-modernization.html" rel="next">Next: Content modernization starts with content, not systems →</a> <a href="minigraphs.html" rel="prev">← Previous: Minigraphs</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>

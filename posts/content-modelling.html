@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The central lesson from thirty years of practice – model what the content says, not what the world should look like">
+  <title>Content modelling = modelling the content – True but Irrelevant</title>
+  <meta name="author" content="Rob Schrauwen">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://mrrob.mijnweb.site/posts/content-modelling.html">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="True but Irrelevant" href="../feed.xml">
+  <meta property="og:site_name" content="True but Irrelevant">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Content modelling = modelling the content – True but Irrelevant">
+  <meta property="og:url" content="https://mrrob.mijnweb.site/posts/content-modelling.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Content modelling = modelling the content – True but Irrelevant">
+  <meta property="og:description" content="The central lesson from thirty years of practice – model what the content says, not what the world should look like">
+  <meta name="twitter:description" content="The central lesson from thirty years of practice – model what the content says, not what the world should look like">
+  <meta property="og:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta name="twitter:image" content="https://mrrob.mijnweb.site/img/rob.jpg">
+  <meta property="article:published_time" content="2026-08-02">
+  <meta property="article:modified_time" content="2026-08-02">
+  <meta property="article:author" content="Rob Schrauwen">
+  <meta property="article:tag" content="content-modelling">
+  <meta property="article:tag" content="xml">
+  <meta property="article:tag" content="linked-data">
+    <script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Content modelling = modelling the content",
+    "description": "The central lesson from thirty years of practice – model what the content says, not what the world should look like",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://mrrob.mijnweb.site/posts/content-modelling.html"
+    },
+    "url": "https://mrrob.mijnweb.site/posts/content-modelling.html",
+    "datePublished": "2026-08-02",
+    "dateModified": "2026-08-02",
+    "author": {
+      "@type": "Person",
+      "@id": "https://mrrob.mijnweb.site/#author",
+      "name": "Rob Schrauwen",
+      "url": "https://mrrob.mijnweb.site/about.html"
+    },
+    "publisher": {
+      "@type": "Person",
+      "name": "Rob Schrauwen"
+    },
+    "inLanguage": "en",
+    "keywords": "content-modelling, xml, linked-data",
+    "image": "https://mrrob.mijnweb.site/img/rob.jpg",
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": "https://mrrob.mijnweb.site/#website",
+      "name": "True but Irrelevant",
+      "url": "https://mrrob.mijnweb.site/"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://mrrob.mijnweb.site/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Blog",
+        "item": "https://mrrob.mijnweb.site/blog.html"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Content modelling = modelling the content",
+        "item": "https://mrrob.mijnweb.site/posts/content-modelling.html"
+      }
+    ]
+  }
+]
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-title-block">
+      <a class="site-title" href="../">True but Irrelevant</a>
+      <span class="site-subtitle">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</span>
+    </div>
+    <nav class="site-nav">
+      <a href="../">Home</a>
+      <a href="../blog.html">Blog</a>
+      <a href="../talks.html">Talks</a>
+      <a href="../about.html">About</a>
+    </nav>
+  </header>
+  <main>
+    <article>
+  <header class="post-header">
+    <h1 class="post-title">Content modelling = modelling the content</h1>
+    <p class="post-subtitle">The central lesson from thirty years of practice – model what the content says, not what the world should look like</p>
+    <div class="post-meta"><a class="tag" href="../tags/content-modelling.html">content-modelling</a><a class="tag" href="../tags/xml.html">xml</a><a class="tag" href="../tags/linked-data.html">linked-data</a></div>
+    <p class="post-provenance">By <a href="../about.html">Rob Schrauwen</a>, former Chief Content Architect at Elsevier. Originally written May 2024 · Published here 2 August 2026</p>
+  </header>
+  <div class="post-body">
+    <p>You can only get an eye-opener if you have your eyes wide open. Only then can you observe the world deeply and detect things or patterns that are hidden. This is particularly true for content modelling.</p>
+<p>As the name suggests, content modelling is about modelling the <em>content</em> – not the world.</p>
+<h2>The affiliation example</h2>
+<p>Take "affiliations". One can take the view that affiliations in a database are modelled incorrectly, because an affiliation is a relationship that connects a person to an organisation. It is tempting to apply this knowledge of the world, and you will get a lot of support from colleagues who agree. But what we call an "affiliation" in our content is often not an affiliation at all. It can be a job title. It can be multiple affiliations in one string. It can be just a street address. It cannot always be tied to any specific author in the article.</p>
+<p>Following what we know about the world instead of scrutinising the content will create an even worse model. We know this mistake was made in funding data schemas: modellers imposed a clean logical structure on data that is inherently messy, and the result was a model that fit the ideal world but not the content.</p>
+<h2>Edge cases are the real test</h2>
+<p>Content modelling requires a passion for edge cases, and even corner cases – places where two or more edges meet – and curiosity about the actual corpus.</p>
+<p>In my experience, for every colleague who finds an edge case exciting there is one who finds it boring. The latter group tends to be less suited to content modelling.</p>
+<p>Edge cases I have encountered in practice: an author whose name contains a question mark (yes, really), who also has had a gender change. A document authored by "Bill and Melinda Gates" – which does not contain "Bill Gates" as a substring. A conference paper whose full reference list appears in the frontmatter of the volume, not within the chapter. These are not theoretical; they exist in any large corpus.</p>
+<h2>Markup in linked data</h2>
+<p>In our context, some limited markup is allowed in content fields – sub- and superscripts. This is a challenge when moving to linked data, because it fits with the world of HTML, not with the world of JSON-LD.</p>
+<p>The right approach: when we expose content through a context view, the HTML presentation layer can have all the richness it needs. The linked data layer connects assertions about the content to the content. The linked data user is not interested in the markup, and will not be processing JSON key-value pairs through an XML processor. The linked data user needs clean, true assertions.</p>
+<p>Every assertion that is not true pollutes the knowledge graph. Our objective is to create the best knowledge graph – one where every assertion is true. Owing to the limited nature of markup in older schemas, the fields we have are already a distortion of the real titles and abstracts. What the XML is telling us in those cases are <em>false assertions</em> that should not be allowed into the knowledge graph.</p>
+<p>The ground rule "no data left behind" should not degenerate to "no garbage left behind" out of fear that we might lose something – something that is mostly wrong. Let us serve the linked data user with proper linked data. The content presentation layer will come; it is important, but it is less urgent than getting the assertions right.</p>
+    <h2>Related posts</h2>
+<ul class="blog-list">
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/beauty-of-minigraphs.html">The beauty of minigraphs</a></span> <span class="blog-list-subtitle">A worked example showing what goes wrong with a single XML file – and how minigraphs fix it</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/minigraphs.html">Minigraphs</a></span> <span class="blog-list-subtitle">A canvas plus annotations – a better way to structure scholarly content</span></li>
+<li class="blog-list-item"><span class="blog-list-date">2 August 2026</span><span class="blog-list-title"><a href="../posts/cpld-and-history.html">CP/LD, and a bit of history</a></span> <span class="blog-list-subtitle">A new NISO standard prompts a look at thirty years of content standards – and what comes next</span></li>
+</ul>
+  </div>
+  <footer class="post-footer">
+    <a href="../blog.html">← All posts</a>
+    <a href="data-cleansing-vs-laundering.html" rel="next">Next: A fine line between data cleansing and data laundering →</a> <a href="profile-ready-entities.html" rel="prev">← Previous: Profile-ready entities</a>
+  </footer>
+</article>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.0 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+</body>
+</html>
