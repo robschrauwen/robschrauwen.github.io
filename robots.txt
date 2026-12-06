@@ -2,5 +2,10 @@
 
 User-agent: *
 Disallow: /webstats.html
+Sitemap: https://mrrob.mijnweb.site
+
+Sitemap: https://mrrob.mijnweb.site/sitemap.xml
 
 Sitemap: https://robschrauwen.github.io/sitemap.xml
+
+Sitemap: https://robschrauwen.nl/sitemap.xml
