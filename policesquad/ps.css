@@ -1,0 +1,53 @@
+/* $Id: ps.css,v 1.1.1.1 2004/06/23 19:38:58 rob Exp $ */
+
+BODY 
+  {background-color: #333333;
+   color: #ffbd77;
+   font-family: Verdana, Arial;
+   font-size: 10pt
+  }
+
+P
+  {margin-left: 2em;
+   width: 600px 
+  }
+
+H1
+  {font-style: italic}
+
+STRONG
+  {color: #ff88ff}
+
+TD STRONG
+  {color: #ff88ff}
+
+TD
+  {font-size: 10pt;
+   color: #ffbd77;
+  }
+
+A:link
+  {color: #ffbd77}
+
+A:visited
+  {color: #ffbd77}
+
+A:hover
+  {color: #ffff88}
+
+TABLE
+  {table-layout: fixed}
+
+/* Necessary for Netscape */
+
+TABLE, TR, TD, H3, P
+  {font-family: Verdana, Arial;
+   color: #ffbd77
+  }
+
+TABLE, TR, TD
+  {font-size: 10pt}
+
+
+
+

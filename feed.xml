@@ -2,146 +2,146 @@
 <rss version="2.0">
   <channel>
     <title>True but Irrelevant</title>
-    <link>https://mrrob.mijnweb.site/</link>
+    <link>https://robschrauwen.github.io/</link>
     <description>Essays by Rob Schrauwen, former Chief Content Architect at Elsevier, on content standards, XML, data models and the history of making science machine-readable.</description>
     <language>en</language>
     <item>
       <title>When Following the Rules Breaks the Policy</title>
-      <link>https://mrrob.mijnweb.site/posts/when-following-the-rules-breaks-the-policy.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/when-following-the-rules-breaks-the-policy.html</guid>
+      <link>https://robschrauwen.github.io/posts/when-following-the-rules-breaks-the-policy.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/when-following-the-rules-breaks-the-policy.html</guid>
       <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
       <description>Sometimes a solution faithfully follows an operational rule while undermining the very policy the rule was meant to implement. Retraction notices in author profiles are a case in point.</description>
     </item>
     <item>
       <title>Bloodlines</title>
-      <link>https://mrrob.mijnweb.site/posts/bloodlines-and-given-names.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/bloodlines-and-given-names.html</guid>
+      <link>https://robschrauwen.github.io/posts/bloodlines-and-given-names.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/bloodlines-and-given-names.html</guid>
       <pubDate>Wed, 07 Oct 2026 12:00:00 +0000</pubDate>
       <description>What tagging given names tells us about company history (and about data modeling)</description>
     </item>
     <item>
       <title>Are we helping book authors and editors?</title>
-      <link>https://mrrob.mijnweb.site/posts/books-in-a-journals-database.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/books-in-a-journals-database.html</guid>
+      <link>https://robschrauwen.github.io/posts/books-in-a-journals-database.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/books-in-a-journals-database.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Filling coverage gaps doesn't make a good data product if the underlying model is built for journals</description>
     </item>
     <item>
       <title>Is an editorial an editorial?</title>
-      <link>https://mrrob.mijnweb.site/posts/is-an-editorial-an-editorial.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/is-an-editorial-an-editorial.html</guid>
+      <link>https://robschrauwen.github.io/posts/is-an-editorial-an-editorial.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/is-an-editorial-an-editorial.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Model the content, not the words – the central lesson of content modelling, applied to document types</description>
     </item>
     <item>
       <title>Twenty years of Tag by Tag</title>
-      <link>https://mrrob.mijnweb.site/posts/twenty-years-tag-by-tag.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/twenty-years-tag-by-tag.html</guid>
+      <link>https://robschrauwen.github.io/posts/twenty-years-tag-by-tag.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/twenty-years-tag-by-tag.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>The printed XML documentation that standardised scientific publishing – and what comes after it</description>
     </item>
     <item>
       <title>A fine line between data cleansing and data laundering</title>
-      <link>https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/data-cleansing-vs-laundering.html</guid>
+      <link>https://robschrauwen.github.io/posts/data-cleansing-vs-laundering.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/data-cleansing-vs-laundering.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>The principle of faithful exhibit capture – and why correcting the input is the wrong answer</description>
     </item>
     <item>
       <title>Content modelling = modelling the content</title>
-      <link>https://mrrob.mijnweb.site/posts/content-modelling.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/content-modelling.html</guid>
+      <link>https://robschrauwen.github.io/posts/content-modelling.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/content-modelling.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>The central lesson from thirty years of practice – model what the content says, not what the world should look like</description>
     </item>
     <item>
       <title>Profile-ready entities</title>
-      <link>https://mrrob.mijnweb.site/posts/profile-ready-entities.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/profile-ready-entities.html</guid>
+      <link>https://robschrauwen.github.io/posts/profile-ready-entities.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/profile-ready-entities.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Why technical entity definitions and user-facing profile pages don't always map one-to-one</description>
     </item>
     <item>
       <title>Abstracts are en vogue again</title>
-      <link>https://mrrob.mijnweb.site/posts/abstracts-en-vogue.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/abstracts-en-vogue.html</guid>
+      <link>https://robschrauwen.github.io/posts/abstracts-en-vogue.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/abstracts-en-vogue.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Decades of neglect in the secondary database – now amplified by AI</description>
     </item>
     <item>
       <title>Validation by the producer, verification by the consumer</title>
-      <link>https://mrrob.mijnweb.site/posts/validation-by-the-producer.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/validation-by-the-producer.html</guid>
+      <link>https://robschrauwen.github.io/posts/validation-by-the-producer.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/validation-by-the-producer.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>A principle learned the hard way in the 1990s – and still worth repeating</description>
     </item>
     <item>
       <title>CP/LD, and a bit of history</title>
-      <link>https://mrrob.mijnweb.site/posts/cpld-and-history.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/cpld-and-history.html</guid>
+      <link>https://robschrauwen.github.io/posts/cpld-and-history.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/cpld-and-history.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>A new NISO standard prompts a look at thirty years of content standards – and what comes next</description>
     </item>
     <item>
       <title>Acting on errata</title>
-      <link>https://mrrob.mijnweb.site/posts/acting-on-errata.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/acting-on-errata.html</guid>
+      <link>https://robschrauwen.github.io/posts/acting-on-errata.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/acting-on-errata.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>A broadcast correction from the paper era – and why databases should actually apply it</description>
     </item>
     <item>
       <title>Keep an eye on the prize</title>
-      <link>https://mrrob.mijnweb.site/posts/keep-an-eye-on-the-prize.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/keep-an-eye-on-the-prize.html</guid>
+      <link>https://robschrauwen.github.io/posts/keep-an-eye-on-the-prize.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/keep-an-eye-on-the-prize.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>The arguments used to justify each technology transition are usually things we could already do – the real reasons lie elsewhere</description>
     </item>
     <item>
       <title>How data products lead the way for quality</title>
-      <link>https://mrrob.mijnweb.site/posts/data-products-and-quality.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/data-products-and-quality.html</guid>
+      <link>https://robschrauwen.github.io/posts/data-products-and-quality.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/data-products-and-quality.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Measuring capability quality instead of data product quality is how we fool ourselves</description>
     </item>
     <item>
       <title>The mother of all metrics</title>
-      <link>https://mrrob.mijnweb.site/posts/mother-of-all-metrics.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/mother-of-all-metrics.html</guid>
+      <link>https://robschrauwen.github.io/posts/mother-of-all-metrics.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/mother-of-all-metrics.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>How long does it take to find a data error? That number is too low – and it reveals a deeper problem</description>
     </item>
     <item>
       <title>The beauty of minigraphs</title>
-      <link>https://mrrob.mijnweb.site/posts/beauty-of-minigraphs.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/beauty-of-minigraphs.html</guid>
+      <link>https://robschrauwen.github.io/posts/beauty-of-minigraphs.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/beauty-of-minigraphs.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>A worked example showing what goes wrong with a single XML file – and how minigraphs fix it</description>
     </item>
     <item>
       <title>Data mottos worth repeating</title>
-      <link>https://mrrob.mijnweb.site/posts/data-mottos.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/data-mottos.html</guid>
+      <link>https://robschrauwen.github.io/posts/data-mottos.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/data-mottos.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Some short rules that have guided content and data work for decades – and why ISO standards often violate them</description>
     </item>
     <item>
       <title>Content modernization starts with content, not systems</title>
-      <link>https://mrrob.mijnweb.site/posts/content-modernization.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/content-modernization.html</guid>
+      <link>https://robschrauwen.github.io/posts/content-modernization.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/content-modernization.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>The general mindset is towards systems modernization – but users are waiting for modernized content</description>
     </item>
     <item>
       <title>The two dimensions of content</title>
-      <link>https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/two-dimensions-of-content.html</guid>
+      <link>https://robschrauwen.github.io/posts/two-dimensions-of-content.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/two-dimensions-of-content.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Analytics and presentation impose completely different requirements on the same data</description>
     </item>
     <item>
       <title>Minigraphs</title>
-      <link>https://mrrob.mijnweb.site/posts/minigraphs.html</link>
-      <guid isPermaLink="true">https://mrrob.mijnweb.site/posts/minigraphs.html</guid>
+      <link>https://robschrauwen.github.io/posts/minigraphs.html</link>
+      <guid isPermaLink="true">https://robschrauwen.github.io/posts/minigraphs.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>A canvas plus annotations – a better way to structure scholarly content</description>
     </item>
