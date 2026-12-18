@@ -41,17 +41,19 @@ body {
   margin: 0 auto;
   padding: 2.2rem 0 1.4rem;
   border-bottom: 2px solid var(--ink);
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.5rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "title nav"
+    "subtitle subtitle";
+  align-items: start;
+  column-gap: 2rem;
+  row-gap: 0.15rem;
 }
 
 .site-title-block {
-  display: flex;
-  flex-direction: column;
-  gap: 0.1rem;
+  grid-area: title;
+  min-width: 0;
 }
 
 .site-title {
@@ -66,6 +68,7 @@ body {
 .site-title:hover { color: var(--accent); }
 
 .site-subtitle {
+  grid-area: subtitle;
   font-family: 'Source Sans 3', sans-serif;
   font-size: 0.82rem;
   color: var(--ink-faint);
@@ -73,9 +76,11 @@ body {
 }
 
 .site-nav {
+  grid-area: nav;
   display: flex;
   align-items: center;
   flex-shrink: 0;
+  gap: 1rem;
 }
 
 .site-nav a {
@@ -85,7 +90,7 @@ body {
   letter-spacing: 0.06em;
   color: var(--ink-soft);
   text-decoration: none;
-  margin-left: 1.4rem;
+  margin-left: 0;
 }
 .site-nav a:hover { color: var(--accent); }
 
@@ -160,6 +165,7 @@ main {
 .post-body a { color: var(--accent); }
 .post-body a:visited { color: var(--accent-warm); }
 .post-body a:hover { text-decoration: underline; }
+.post-body img.scaled-image { width: var(--image-width); }
 
 .post-body ul, .post-body ol {
   margin: 0.4rem 0 1.3rem 1.5rem;
@@ -509,7 +515,13 @@ hr.talk-divider {
 @media (max-width: 600px) {
   html { font-size: 16px; }
   .post-title { font-size: 1.6rem; }
-  .site-header { flex-direction: column; }
+  .site-header {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "nav" "subtitle";
+    row-gap: 0.45rem;
+  }
+  .site-nav { flex-wrap: wrap; width: 100%; }
+  .post-body img.scaled-image { width: 100%; }
   .home-sections { grid-template-columns: 1fr; }
   .blog-list-date { width: 100%; }
 }
@@ -529,11 +541,52 @@ img {
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--ink);
-  margin-left: 1.4rem;
+  margin-left: 0;
   cursor: default;
 }
 span.site-title,
 span.site-title:hover {
   color: var(--ink);
   cursor: default;
+}
+
+/* --- Mottos page ------------------------------------------ */
+.motto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 1.2rem 0 2rem;
+}
+.motto {
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: 3px;
+  padding: 0.9rem 1.1rem 1rem;
+}
+.post-body .motto h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  margin: 0 0 0.4rem;
+}
+.post-body .motto p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.motto-grid.earlier .motto { border-left-color: var(--accent-warm); }
+
+.poster-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 1rem 1.6rem;
+  margin: 1rem 0 0;
+}
+.post-body .poster-group h4 { margin: 0 0 0.3rem; }
+.post-body .poster-group ul { margin: 0 0 0 1.1rem; }
+.post-body .poster-group li { font-size: 0.9rem; color: var(--ink-soft); line-height: 1.5; }
+
+@media (max-width: 600px) {
+  .motto-grid { grid-template-columns: 1fr; }
 }

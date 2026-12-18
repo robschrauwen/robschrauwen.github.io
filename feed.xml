@@ -6,6 +6,13 @@
     <description>Essays by Rob Schrauwen, former Chief Content Architect at Elsevier, on content standards, XML, data models and the history of making science machine-readable.</description>
     <language>en</language>
     <item>
+      <title>Lost and Found</title>
+      <link>https://robschrauwen.nl/posts/lost-and-found.html</link>
+      <guid isPermaLink="true">https://robschrauwen.nl/posts/lost-and-found.html</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0000</pubDate>
+      <description>My suitcase flew to New York while I flew to Bangalore. Getting it back was not the same as getting back everything that went with it – and the same holds for the identifiers in a knowledge graph.</description>
+    </item>
+    <item>
       <title>When Following the Rules Breaks the Policy</title>
       <link>https://robschrauwen.nl/posts/when-following-the-rules-breaks-the-policy.html</link>
       <guid isPermaLink="true">https://robschrauwen.nl/posts/when-following-the-rules-breaks-the-policy.html</guid>
@@ -137,13 +144,6 @@
       <guid isPermaLink="true">https://robschrauwen.nl/posts/two-dimensions-of-content.html</guid>
       <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
       <description>Analytics and presentation impose completely different requirements on the same data</description>
-    </item>
-    <item>
-      <title>Minigraphs</title>
-      <link>https://robschrauwen.nl/posts/minigraphs.html</link>
-      <guid isPermaLink="true">https://robschrauwen.nl/posts/minigraphs.html</guid>
-      <pubDate>Sun, 02 Aug 2026 12:00:00 +0000</pubDate>
-      <description>A canvas plus annotations – a better way to structure scholarly content</description>
     </item>
   </channel>
 </rss>
