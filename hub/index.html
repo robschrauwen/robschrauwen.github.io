@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Domain Map · True but Irrelevant</title>
+  <meta name="description" content="A map of True but Irrelevant and the small independent sites around it.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://robschrauwen.nl/hub/">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://robschrauwen.nl/#website",
+      "name": "True but Irrelevant",
+      "url": "https://robschrauwen.nl/",
+      "description": "Essays by Rob Schrauwen, former Chief Content Architect at Elsevier, on content standards, XML, data models and the history of making science machine-readable.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://robschrauwen.nl/#me"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://robschrauwen.nl/hub/#webpage",
+      "name": "Domain Map",
+      "url": "https://robschrauwen.nl/hub/",
+      "description": "A map of True but Irrelevant and the small independent sites around it.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://robschrauwen.nl/#website"
+      },
+      "author": {
+        "@id": "https://robschrauwen.nl/#me"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://robschrauwen.nl/#me",
+      "name": "Rob Schrauwen",
+      "jobTitle": "Former Chief Content Architect at Elsevier",
+      "description": "Thirty years in scientific publishing: content standards, XML DTDs, data models and the Research Data Platform.",
+      "url": "https://robschrauwen.nl/about.html",
+      "sameAs": [
+        "https://linkedin.com/in/robschrauwen",
+        "https://orcid.org/0000-0002-3181-5427",
+        "https://github.com/robschrauwen",
+        "https://youtube.com/@rob.schrauwen"
+      ],
+      "image": "https://robschrauwen.nl/img/rob.jpg"
+    }
+  ]
+}
+  </script>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../hub.css">
+</head>
+<body class="hub-body">
+  <main class="hub-page">
+    <h1 class="hub-title">Domain Map</h1>
+    <div class="hub-map" id="hub-map" data-active="">
+      <section class="hub-node main-node" aria-label="True but Irrelevant">
+        <div class="main-copy">
+            <a class="main-title" href="../index.html">True but Irrelevant</a>
+          <div class="org-chart">
+            <a class="tree-root" href="../index.html">Home</a>
+            <ul><li><a href="../blog.html">Blog</a></li>
+<li><a href="../talks.html">Talks</a></li>
+<li><a href="../mottos.html">Mottos</a></li>
+<li><a href="../about.html">About</a></li></ul>
+          </div>
+          <p class="main-description">Rob Schrauwen on content, standards, and thirty years inside scientific publishing</p>
+        </div>
+        <button class="main-slash" id="main-slash" type="button" aria-label="Expand the main site">/</button>
+      </section>
+      <button class="hub-node hub-point" id="hub-point" type="button" aria-label="Show all sites"><code>/hub</code></button>
+      <div class="hub-branches" id="hub-branches"><section class="hub-branch" data-branch="policesquad" style="--node-bg: #333333; --node-ink: #ffbd77; --node-font: Verdana, Arial, sans-serif; --node-title-style: italic; --node-description-size: .75rem">
+          <button class="hub-node branch-node" type="button" aria-pressed="false"
+                  aria-label="Explore Police Squad!">
+            <span class="node-slug">/policesquad</span>
+            <span class="node-details"><strong>Police Squad!</strong>
+              <span>A fan site celebrating the wonderfully absurd television series starring Leslie Nielsen.</span></span>
+          </button>
+          <a class="branch-visit" href="../policesquad/index.htm">Visit Police Squad! ↗</a>
+        </section>
+      </div>
+    </div>
+    <p class="hub-hint" id="hub-hint">Select a small circle to explore a site. Select its enlarged circle again or use its visit link to open it.</p>
+  </main>
+  <footer class="site-footer">
+    <span>© 2026 Rob Schrauwen · v1.4 · Licensed under
+    <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>
+    except where otherwise noted.</span>
+    <span>Written in Markdown · Built with Python</span>
+  </footer>
+  <script>
+    const hubBranches = [{"name": "policesquad", "url": "../policesquad/index.htm"}];
+    const map = document.getElementById('hub-map');
+    const hint = document.getElementById('hub-hint');
+    const showOverview = () => {
+      map.dataset.active = '';
+      document.querySelectorAll('.branch-node').forEach(node => node.setAttribute('aria-pressed', 'false'));
+      hint.textContent = 'Select a small circle to explore a site. Select its enlarged circle again or use its visit link to open it.';
+    };
+    document.querySelectorAll('.branch-node').forEach(button => {
+      button.addEventListener('click', () => {
+        const branch = button.closest('.hub-branch');
+        const name = branch.dataset.branch;
+        if (map.dataset.active === name) {
+          window.location.href = hubBranches.find(item => item.name === name).url;
+          return;
+        }
+        map.dataset.active = name;
+        document.querySelectorAll('.branch-node').forEach(node =>
+          node.setAttribute('aria-pressed', String(node === button)));
+        hint.textContent = 'Select the enlarged circle again or use its visit link to open the site. Select /hub to return to the overview.';
+      });
+    });
+    document.getElementById('hub-point').addEventListener('click', showOverview);
+    document.getElementById('main-slash').addEventListener('click', showOverview);
+  </script>
+</body>
+</html>
