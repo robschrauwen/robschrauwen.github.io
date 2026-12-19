@@ -8,4 +8,7 @@
     <loc>https://robschrauwen.nl/sitemap-policesquad.xml</loc>
     <lastmod>2026-12-06</lastmod>
   </sitemap>
+  <sitemap>
+    <loc>https://robschrauwen.nl/sitemap-en-dash.xml</loc>
+  </sitemap>
 </sitemapindex>

@@ -520,7 +520,7 @@ hr.talk-divider {
     grid-template-areas: "title" "nav" "subtitle";
     row-gap: 0.45rem;
   }
-  .site-nav { flex-wrap: wrap; width: 100%; }
+  .site-nav { flex-wrap: wrap; width: 100%; row-gap: 0.2rem; }
   .post-body img.scaled-image { width: 100%; }
   .home-sections { grid-template-columns: 1fr; }
   .blog-list-date { width: 100%; }
